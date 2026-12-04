@@ -16,7 +16,7 @@ bbpress-wp-tweaks CSS file for styling frontend and backend
 }
 
 /* users widget with count */
-.bbwptw-users-count{font-size: 90%; opacity: .8; margin-left: 10px;}
+.bbwptw-users-count{font-size: 90%; opacity: .8; margin-left: 10px; margin-inline-start: 10px;}
 
 
 /* ADMIN */
@@ -27,7 +27,7 @@ bbpress-wp-tweaks CSS file for styling frontend and backend
 /* admin options page */
 .bbwptw-main,
 .bbwptw-side{ width: 65%; display: inline-block;vertical-align: top;}
-.bbwptw-side{width: 30%; margin-left: 3%;}
+.bbwptw-side{width: 30%; margin-left: 3%; margin-inline-start: 3%;}
 .bbwptw-box{padding: .5rem 1rem; background-color: #fff; border-radius:1rem;}
 
 .bbwptw-header-info {font-size: 1rem;}
